@@ -1,0 +1,13 @@
+<h2>Historique des réservations</h2>
+<div *ngFor="let r of reservations; let i = index" class="reservation-card" [id]="'res-' + i">
+  <div class="reservation-info">
+    <p><strong>ID Matériel:</strong> {{ r.equipmentId }}</p>
+    <p><strong>Date début:</strong> {{ r.dateDebut }}</p>
+    <p><strong>Date fin:</strong> {{ r.dateFin }}</p>
+    <p><strong>Montant:</strong> {{ r.montant }} FCFA</p>
+    <p><strong>Statut:</strong> {{ r.statut }}</p>
+  </div>
+  <div class="reservation-actions">
+    <button (click)="annuler(r)">Annuler</button>
+  </div>
+</div>

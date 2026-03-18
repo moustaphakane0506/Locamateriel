@@ -1,0 +1,15 @@
+<h2>Réserver un matériel</h2>
+<form (ngSubmit)="reserver()">
+  <label>ID Matériel :</label>
+  <input type="number" [(ngModel)]="equipmentId" name="equipmentId" required />
+
+  <label>Date début :</label>
+  <input type="date" [(ngModel)]="dateDebut" name="dateDebut" required />
+
+  <label>Date fin :</label>
+  <input type="date" [(ngModel)]="dateFin" name="dateFin" required />
+
+  <p>Montant estimé : {{ calculMontant() }} FCFA</p>
+
+  <button type="submit">Réserver</button>
+</form>
